@@ -366,8 +366,8 @@ initialize_postgresql_cluster() {
     {
         echo "port = 5437"
         echo "listen_addresses = 'localhost'"
-        echo "shared_buffers = 256MB"
-        echo "max_connections = 100"
+        echo "shared_buffers = 64MB"
+        echo "max_connections = 30"
     } >> /databasus-data/pgdata/postgresql.conf
 }
 
