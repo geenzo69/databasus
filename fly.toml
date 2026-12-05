@@ -4,7 +4,7 @@
 #
 
 app = 'databasus'
-primary_region = 'iad'
+primary_region = 'ord'
 
 [build]
 [http_service]
